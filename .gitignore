@@ -1,0 +1,29 @@
+# Python / Virtual Environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment & Secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Runtime Data, Logs, and Generated Reports
+Data/
+Report/
+reports/
+logs/
+Clean_File/
+
+# Jupyter & OS Artifacts
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak

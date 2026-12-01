@@ -1,0 +1,24 @@
+# Election UAT Pipeline Dependencies
+# Version: 2.0.0
+
+# Core dependencies
+pandas>=1.5.0
+numpy>=1.23.0
+psycopg2-binary>=2.9.0
+python-dotenv>=1.0.0
+
+# For batch processing
+asyncpg>=0.27.0
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# Optional: Type checking
+# mypy>=1.0.0
+# pandas-stubs>=1.5.0
+
+# Optional: Code formatting
+# black>=23.0.0
+# isort>=5.12.0
+# flake8>=6.0.0
